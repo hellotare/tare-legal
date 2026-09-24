@@ -1,48 +1,80 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tare</title>
+  <title>Legal · Rechtliches — Tare</title>
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
-  <div class="wrap">
-    <header class="site">
-      <span class="brand">Tare</span>
-      <nav>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="impressum.html">Impressum</a>
-        <a href="agb.html">AGB</a>
-      </nav>
-    </header>
+  <nav class="site">
+    <a class="brand" href="index.html" data-keeplang>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><line x1="4" y1="8.5" x2="20" y2="8.5" stroke="#F2F2F2" stroke-width="1.7" stroke-linecap="round"/><path d="M12 8.5 L6.5 18 H17.5 Z" fill="none" stroke="#F2F2F2" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="2.4" fill="#00D7C3"/></svg>
+      <span>Tare</span>
+    </a>
+    <div class="right">
+      <div class="lang"><button class="en">EN</button><button class="de">DE</button></div>
+    </div>
+  </nav>
 
-    <p class="eyebrow">Wellness-Werkzeug — kein Medizinprodukt</p>
-    <h1>Tare</h1>
-    <p>Tare misst deine tägliche kognitive Tagesform mit kurzen Aufgaben aus der
-    kognitiven Forschung und vergleicht sie mit deiner eigenen Baseline. Alles bleibt
-    auf deinem iPhone.</p>
+  <main class="wrap">
+    <p class="eyebrow"><span data-l="en">Legal</span><span data-l="de">Rechtliches</span></p>
+    <h1><span data-l="en">Legal information</span><span data-l="de">Rechtliches</span></h1>
 
-    <div class="hero-links">
-      <a href="datenschutz.html">Datenschutzerklärung →</a>
-      <a href="impressum.html">Impressum →</a>
-      <a href="agb.html">Nutzungsbedingungen →</a>
+    <p class="lede">
+      <span data-l="en">Privacy policy, imprint and terms of use for the Tare app.</span>
+      <span data-l="de">Datenschutzerklärung, Impressum und Nutzungsbedingungen zur App Tare.</span>
+    </p>
+
+    <h2><span data-l="en">Privacy</span><span data-l="de">Datenschutz</span></h2>
+    <div class="card">
+      <p>
+        <a href="datenschutz.html" data-keeplang><span data-l="en">Privacy policy</span><span data-l="de">Datenschutzerklärung</span></a><br>
+        <span data-l="en">What Tare processes and why it stays on your device.</span>
+        <span data-l="de">Was Tare verarbeitet und warum es auf deinem Gerät bleibt.</span>
+      </p>
     </div>
 
-    <div class="card" style="margin-top:48px">
-      <p style="color:var(--text-2);margin:0">Tare ist ein Wellness-Werkzeug zum Self-Tracking.
-      Es misst die Leistung bei Aufgaben aus der kognitiven Forschung. Es ist
-      <strong>kein Medizinprodukt</strong> und nicht dazu bestimmt, Erkrankungen zu
-      diagnostizieren, zu behandeln, zu heilen oder zu verhüten. Es ersetzt keine
-      ärztliche Beratung. Absolute Reaktionszeiten sind geräteabhängig — Tare zeigt
-      Veränderungen relativ zu deinem eigenen Ausgangswert.</p>
+    <h2><span data-l="en">Imprint</span><span data-l="de">Impressum</span></h2>
+    <div class="card">
+      <p>
+        <a href="impressum.html" data-keeplang><span data-l="en">Imprint</span><span data-l="de">Impressum</span></a><br>
+        <span data-l="en">Information pursuant to § 5 DDG and § 18 MStV.</span>
+        <span data-l="de">Angaben gemäß § 5 DDG und § 18 MStV.</span>
+      </p>
     </div>
 
-    <footer class="site">
-      Tare — kein Medizinprodukt, nicht zur Diagnose. ·
-      <a href="datenschutz.html">Datenschutz</a> ·
-      <a href="impressum.html">Impressum</a>
-    </footer>
-  </div>
+    <h2><span data-l="en">Terms</span><span data-l="de">Nutzungsbedingungen</span></h2>
+    <div class="card">
+      <p>
+        <a href="agb.html" data-keeplang><span data-l="en">Terms of use</span><span data-l="de">Nutzungsbedingungen</span></a><br>
+        <span data-l="en">Apple is the seller; these terms supplement Apple's Standard EULA.</span>
+        <span data-l="de">Apple ist der Verkäufer; diese Bedingungen ergänzen die Apple-Standard-EULA.</span>
+      </p>
+    </div>
+
+    <h2><span data-l="en">Note</span><span data-l="de">Hinweis</span></h2>
+    <p>
+      <span data-l="en">Tare is a wellness tool for self-observation. It is <strong>not a medical device</strong> and is not intended to diagnose, treat, cure or prevent any disease.</span>
+      <span data-l="de">Tare ist ein Wellness-Werkzeug zur Selbstbeobachtung. Es ist <strong>kein Medizinprodukt</strong> und nicht dazu bestimmt, Erkrankungen zu diagnostizieren, zu behandeln, zu heilen oder zu verhüten.</span>
+    </p>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><line x1="4" y1="8.5" x2="20" y2="8.5" stroke="#A8ABAB" stroke-width="1.7" stroke-linecap="round"/><path d="M12 8.5 L6.5 18 H17.5 Z" fill="none" stroke="#A8ABAB" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="2.2" fill="#00D7C3"/></svg>
+        <span>Tare</span>
+      </div>
+      <div class="links">
+        <a href="datenschutz.html" data-keeplang><span data-l="en">Privacy</span><span data-l="de">Datenschutz</span></a>
+        <a href="impressum.html" data-keeplang><span data-l="en">Imprint</span><span data-l="de">Impressum</span></a>
+        <a href="agb.html" data-keeplang><span data-l="en">Terms</span><span data-l="de">AGB</span></a>
+      </div>
+      <div class="disclaimer" data-l="en">Tare is a wellness product, not a medical device. It makes no diagnoses and does not replace medical advice. On-device by default.</div>
+      <div class="disclaimer" data-l="de">Tare ist ein Wellness-Produkt, kein Medizinprodukt. Es stellt keine Diagnosen und ersetzt keine ärztliche Beratung. On-device by default.</div>
+    </div>
+  </footer>
 </body>
 </html>
